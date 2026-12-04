@@ -37,8 +37,8 @@ export function HotelMap({ hotels, dateRange, center, radius, selectedHotel, onS
   return (
     <div className="h-full w-full rounded-xl overflow-hidden shadow-sm border border-gray-200">
       <MapContainer center={[center.lat, center.lng]} zoom={14} className="h-full w-full" zoomControl={true}>
-        <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png" />
+        <TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
         <Circle center={[center.lat, center.lng]} radius={radius * 1609.34}
           pathOptions={{ color: '#3b82f6', fillColor: '#3b82f6', fillOpacity: 0.05, weight: 2, dashArray: '5, 10' }} />
         <Marker position={[center.lat, center.lng]}
