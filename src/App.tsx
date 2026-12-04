@@ -16,6 +16,11 @@ const LOCATION_CENTERS: Record<string, { lat: number; lng: number }> = {
   'center-city': { lat: 39.9526, lng: -75.1652 },
   'old-city': { lat: 39.9496, lng: -75.1468 },
   'rittenhouse': { lat: 39.9496, lng: -75.1715 },
+  'university-city': { lat: 39.9522, lng: -75.1932 },
+  'bensalem': { lat: 40.1046, lng: -74.9516 },
+  'king-of-prussia': { lat: 40.0892, lng: -75.3890 },
+  'cherry-hill': { lat: 39.9346, lng: -75.0307 },
+  'airport': { lat: 39.8744, lng: -75.2424 },
 };
 
 type SortOption = 'price-asc' | 'price-desc' | 'distance' | 'rating';

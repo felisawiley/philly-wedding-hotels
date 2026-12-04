@@ -26,9 +26,18 @@ export function Header({ favoritesCount, onShowComparison, centerLocation, onLoc
               <MapPin className="w-4 h-4 text-gray-500" />
               <select value={centerLocation} onChange={(e) => onLocationChange(e.target.value)}
                 className="bg-transparent text-sm font-medium text-gray-700 focus:outline-none cursor-pointer">
-                <option value="center-city">Center City</option>
-                <option value="old-city">Old City</option>
-                <option value="rittenhouse">Rittenhouse Square</option>
+                <optgroup label="Philadelphia">
+                  <option value="center-city">Center City</option>
+                  <option value="old-city">Old City</option>
+                  <option value="rittenhouse">Rittenhouse Square</option>
+                  <option value="university-city">University City</option>
+                  <option value="airport">Airport Area</option>
+                </optgroup>
+                <optgroup label="Suburbs">
+                  <option value="bensalem">Bensalem</option>
+                  <option value="king-of-prussia">King of Prussia</option>
+                  <option value="cherry-hill">Cherry Hill, NJ</option>
+                </optgroup>
               </select>
             </div>
             {favoritesCount > 0 && (
